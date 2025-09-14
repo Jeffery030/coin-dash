@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://chw8scxbvmcuu"]
+
+[ext_resource type="Texture2D" uid="uid://b210eg78vprav" path="res://assets/cactus.png" id="1_arctj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_arctj"]
+size = Vector2(39, 53)
+
+[node name="Cactus" type="Area2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_arctj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-4.5, 0.5)
+shape = SubResource("RectangleShape2D_arctj")
